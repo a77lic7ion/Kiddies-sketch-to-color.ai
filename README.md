@@ -1,11 +1,41 @@
-<div align="center">
+# Sketch-to-Color AI 🎨
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Sketch-to-Color** is a magical web application that transforms rough parent sketches (or photos!) into professional, high-quality vector coloring pages for kids using Google's Gemini 2.5 Flash model.
 
-  <h1>Built with AI Studio</h2>
+![App Screenshot](https://via.placeholder.com/800x400?text=Sketch-to-Color+Preview)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## ✨ Features
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+*   **Smart Transformation**: Turns "terrible" doodles into cute, "Peppa Pig" style professional vector art.
+*   **Multimodal Input**: Draw directly on the canvas, upload an image, or snap a photo.
+*   **Context Aware**: Describe your drawing (e.g., "A pig jumping in muddy puddles") to help the AI add details you missed.
+*   **Interactive Coloring**: Click-to-fill coloring system for kids to enjoy the result immediately.
+*   **Gallery System**: Save and load your masterpieces.
+*   **Undo/Redo**: Full history support for the coloring phase.
 
-</div>
+## 🛠️ Tech Stack
+
+*   **Frontend**: React 19, TypeScript, Vite logic
+*   **Styling**: Tailwind CSS
+*   **AI**: Google Gemini API (`gemini-2.5-flash`) for image-to-svg generation.
+*   **Icons**: Lucide React
+
+## 🚀 How to Run
+
+1.  Clone the repository.
+2.  Create a `.env` file with your Gemini API key:
+    ```
+    API_KEY=your_google_api_key_here
+    ```
+3.  Install dependencies and start:
+    ```bash
+    npm install
+    npm start
+    ```
+
+## 🎨 Design Philosophy
+
+Designed with a playful, chunky UI that is touch-friendly and resilient for use by parents and kids alike.
+
+---
+*Powered by Google Gemini*
